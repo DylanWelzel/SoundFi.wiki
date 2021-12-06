@@ -6,3 +6,4 @@
 ## 2. Playing songs with continuous play
 * Anyone can press play on a song and listen to it.
 * Ability to pause and play
+* Using React Audio Player
